@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biruk Ahmye | AI & Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+    <div id="cursor-glow"></div>
+
+    <nav>
+        <a href="#" class="logo">BIRUK<span>.AI</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle">
+            <span class="sun">☀️</span>
+            <span class="moon">🌙</span>
+        </button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="profile-container tilt-card">
+            <div class="profile-ring"></div>
+            <div class="profile-pulse"></div>
+            <div class="profile-image-circle">
+                <img src="biruk.jpg" alt="Biruk Ahmye">
+            </div>
+        </div>
+        <h1>Hi, I'm <span class="glow-text">Biruk Ahmye</span></h1>
+        <div class="typing-box">
+            <span id="typing-text"></span><span class="cursor">|</span>
+        </div>
+        <div>
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-glass">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container">
+        <div class="glass-card tilt-card">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am a passionate <strong>Web Developer and AI Engineering Enthusiast</strong> building intelligent systems and modern web applications. I specialize in the intersection of scalable architecture and artificial intelligence.
+            </p>
+            <div class="focus-list">
+                <div class="focus-item">AI Systems</div>
+                <div class="focus-item">Machine Learning</div>
+                <div class="focus-item">Computer Vision</div>
+                <div class="focus-item">Next-Gen Web</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="container">
+        <h2 class="section-title center">Technical Matrix</h2>
+        <div class="skills-grid">
+            <div class="glass-card skill-card tilt-card">
+                <h3>Web Development</h3>
+                <ul>
+                    <li>HTML5 / CSS3</li>
+                    <li>JavaScript</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+            <div class="glass-card skill-card tilt-card">
+                <h3>Full Stack</h3>
+                <ul>
+                    <li>Node.js / Express</li>
+                    <li>Django / Flask</li>
+                    <li>Next.js</li>
+                </ul>
+            </div>
+            <div class="glass-card skill-card tilt-card">
+                <h3>AI Frameworks</h3>
+                <ul>
+                    <li>TensorFlow / PyTorch</li>
+                    <li>Scikit-learn</li>
+                    <li>HuggingFace</li>
+                </ul>
+            </div>
+            <div class="glass-card skill-card tilt-card">
+                <h3>Data Science</h3>
+                <ul>
+                    <li>NumPy / Pandas</li>
+                    <li>Matplotlib</li>
+                    <li>OpenCV</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="container">
+        <h2 class="section-title center">Selected Projects</h2>
+        <div class="project-grid">
+            <div class="glass-card project-card tilt-card">
+                <h3>Moseb AI</h3>
+                <p>AI-powered social media platform with intelligent content ranking and user interaction systems.</p>
+                <div class="tags"><span>AI</span> <span>Social</span> <span>NLP</span></div>
+            </div>
+            <div class="glass-card project-card tilt-card">
+                <h3>ASTU Assistant</h3>
+                <p>LLM-based assistant providing academic and administrative support for university students.</p>
+                <div class="tags"><span>LLM</span> <span>Edu-Tech</span></div>
+            </div>
+            <div class="glass-card project-card tilt-card">
+                <h3>Digital E-Student</h3>
+                <p>Autonomous student platform using computer vision for attendance and automated exam tracking.</p>
+                <div class="tags"><span>Vision</span> <span>Automation</span></div>
+            </div>
+            <div class="glass-card project-card tilt-card">
+                <h3>Virtual AI</h3>
+                <p>Healthcare platform featuring 30+ medical chatbots for patient triage and doctor connection.</p>
+                <div class="tags"><span>Health</span> <span>Chatbots</span></div>
+            </div>
+            <div class="glass-card project-card tilt-card">
+                <h3>Digital MRI</h3>
+                <p>Medical imaging system utilizing YOLO models for precise tumor detection in MRI datasets.</p>
+                <div class="tags"><span>YOLO</span> <span>PyTorch</span> <span>Medical</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="container">
+        <div class="glass-card center">
+            <h2 class="section-title">Initialize Collaboration</h2>
+            <p>Ready to build the next generation of intelligent platforms?</p>
+            <div class="contact-links">
+                <a href="tel:0908296773" class="btn btn-glass contact-item">Phone</a>
+                <a href="mailto:bababruke@gmail.com" class="btn btn-glass contact-item">Email</a>
+                <a href="https://t.me/birukahmye" target="_blank" class="btn btn-glass contact-item">Telegram</a>
+                <a href="https://www.linkedin.com/in/biruk-ahmye-62572b331/" target="_blank" class="btn btn-glass contact-item">LinkedIn</a>
+                <a href="https://github.com/123bruke" target="_blank" class="btn btn-glass contact-item">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p class="name">Biruk Ahmye</p>
+        <p class="role">Web Developer & AI Engineering Enthusiast</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
